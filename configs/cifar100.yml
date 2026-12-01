@@ -33,21 +33,21 @@ diffusion:
 
 training:
     batch_size: 128
-    n_epochs: 2020
-    n_iters: 813280
+    n_epochs:  1300 #2020
+    n_iters: 508300 #813280
     snapshot_freq: 25415
     # validation_freq: 2000
 
 sampling:
-    batch_size: 512
+    batch_size: 256 #512
     last_only: True
     n_samples: 50000
-    ckpt_id: 406640
+    #ckpt_id:  406640
 
 optim:
     weight_decay: 0.000
     optimizer: "Adam"
-    lr: 0.0001
+    lr: 0.0002 #0.0001
     beta1: 0.9
     amsgrad: false
     eps: 0.00000001

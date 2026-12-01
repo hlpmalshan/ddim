@@ -9,7 +9,7 @@ shopt -s nullglob
 
 # -------- Configurable knobs --------
 # Regularization values to sweep
-reg_values=(0.3)
+reg_values=(0.0)
 
 # Base config to use for training (relative to configs/)
 BASE_CONFIG="cifar10.yml"

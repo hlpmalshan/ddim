@@ -10,12 +10,12 @@ shopt -s nullglob
 
 # -------- Config --------
 # Regularization values to sweep (must match your training runs)
-reg_values=(0.01)
+reg_values=(0.0)
 
 # EXACT checkpoint steps to process per run.
 # e.g., CKPT_STEPS=(120000 200000); leave empty () to auto-discover all
 # (~1.7 GB of covariance matrices per checkpoint, so prefer a short list).
-CKPT_STEPS=(800000)
+CKPT_STEPS=(508300) #800k
 
 # Base config (relative to configs/)
 BASE_CONFIG="cifar10.yml"
