@@ -3,7 +3,7 @@ data:
     image_size: 64
     channels: 3
     logit_transform: false
-    uniform_dequantization: false
+    uniform_dequantization: true #false (ASK this)
     gaussian_dequantization: false
     random_flip: true
     rescaled: true
@@ -32,13 +32,13 @@ diffusion:
 
 training:
     batch_size: 128
-    n_epochs: 3907
+    n_epochs:  394 #3907
     n_iters: 500000
     snapshot_freq: 50000
     # validation_freq: 20000
 
 sampling:
-    batch_size: 1024
+    batch_size: 128 #1024
     last_only: True
     n_samples: 50000
     ckpt_id: 10000

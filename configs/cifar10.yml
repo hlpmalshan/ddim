@@ -17,8 +17,8 @@ model:
     out_ch: 3
     ch: 128
     ch_mult: [1, 2, 2, 2]
-    num_res_blocks: 3 #2 
-    attn_resolutions: [16, 8] #[16] 
+    num_res_blocks: 2 
+    attn_resolutions: [16, ] 
     dropout: 0.1
     var_type: fixedlarge
     ema_rate: 0.9999
