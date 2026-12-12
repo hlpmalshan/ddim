@@ -10,7 +10,7 @@ shopt -s nullglob
 
 # -------- Config --------
 # Regularization values to sweep (must match your training runs)
-reg_values=(0.0)
+reg_values=(0.3)
 
 # EXACT checkpoint steps to process per run.
 # e.g., CKPT_STEPS=(120000 200000); leave empty () to auto-discover all
